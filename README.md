@@ -1,6 +1,6 @@
 # 🎨 Random Color Generator
 
-This is a simple **JavaScript + HTML** project that generates random colors at the click of a button.  
+This is a simple **JavaScript + HTML+CSS** project that generates random colors at the click of a button.  
 It also displays the **HEX color code** of the generated color.
 
 ## 🚀 Features
@@ -11,6 +11,7 @@ It also displays the **HEX color code** of the generated color.
 
 ## 🛠️ Tech Stack
 - **HTML5**  
+- **CSS**
 - **JavaScript (ES6)**  
 
 ## 📸 How It Works
